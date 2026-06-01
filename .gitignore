@@ -1,0 +1,28 @@
+# Java/Maven
+**/target/
+**/build/
+**/out/
+**/generated-sources/
+**/generated-test-sources/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / frontend
+node_modules/
+pm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm/
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Temporary and local extraction
+scratch/
+temp_extracted/
